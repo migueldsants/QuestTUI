@@ -42,7 +42,7 @@ track the one that matters, and get a small celebration every time you finish so
 | **Markdown notes** | A built-in editor with live preview, formatting shortcuts, list continuation, a vim mode, and an escape hatch to your real `$EDITOR`. |
 | **Achievements** | Streaks, best days, weekly charts and medals, all from your own history. |
 | **Reminders** | Native notifications on Windows (through WSL) or Linux, even with the journal closed. |
-| **Made to look good** | Thirteen themes for dark and light terminals, Nerd Font icons, animated borders, particles, fireworks, optional sound effects. |
+| **Made to look good** | Fourteen themes for dark and light terminals, Nerd Font icons, animated borders, particles, fireworks, optional sound effects. |
 | **Two languages** | English and Portuguese, switchable at any time with `^L`. |
 
 ## A tour
@@ -107,6 +107,8 @@ Pick one with `t`, or [make your own](#custom-themes).
 switch to a light style with them.
 
 <img src="docs/images/themes-light.gif" alt="Switching between the light themes" width="900">
+
+`torra` follows Omarchy's Ristretto theme: dark coffee, coral, yellow and lilac.
 
 `mono` uses your terminal's own colors and works on any background.
 
@@ -255,7 +257,7 @@ Settings live in `~/.config/questtui/config.toml` and are saved as you change th
 
 ```toml
 theme = "heroi"           # dark: heroi, reino, sombrio, masmorra, cristal,
-                          #       controle, lavanda, cartucho, modo7
+                          #       controle, lavanda, cartucho, modo7, torra
                           # light: alvorada, pergaminho, nuvem · any: mono
 icons = "nerd"            # nerd, unicode, ascii
 lang = "en"               # en, pt

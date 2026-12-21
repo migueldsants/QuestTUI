@@ -12,7 +12,7 @@ import (
 func TestLight(t *testing.T) {
 	light := map[string]bool{
 		"heroi": false, "reino": false, "sombrio": false, "masmorra": false, "cristal": false,
-		"controle": false, "lavanda": false, "cartucho": false, "modo7": false,
+		"controle": false, "lavanda": false, "cartucho": false, "modo7": false, "torra": false,
 		"alvorada": true, "pergaminho": true, "nuvem": true, "mono": false,
 	}
 	themes := Builtin()

@@ -39,7 +39,8 @@ func (t Theme) Light() bool {
 // jogos de aventura de 16 bits: poucas cores, bem saturadas, com molduras de
 // linha dupla. Os primeiros são para terminais escuros (texto creme): os do
 // mundo do herói e os inspirados no console de 16 bits (controle, lavanda,
-// cartucho, modo7). Alvorada, pergaminho e nuvem são para terminais claros
+// cartucho, modo7) e o torra, que segue o tema Ristretto do Omarchy.
+// Alvorada, pergaminho e nuvem são para terminais claros
 // (texto escuro).
 func Builtin() []Theme {
 	return []Theme{
@@ -87,6 +88,11 @@ func Builtin() []Theme {
 			// Mode 7: céus de pôr do sol em magenta, ciano e laranja.
 			Name: "modo7", Fg: "#f2e9ff", Muted: "#8f7fa8", Accent: "#ff7ac8", Accent2: "#46d4e0", Accent3: "#ffb85c",
 			BorderColor: "#5a3f86", Done: "#7ee08a", Danger: "#ff5a5a", Selection: "#2a1840", Border: "double",
+		},
+		{
+			// O tema Ristretto do Omarchy: café escuro, coral, amarelo e lilás.
+			Name: "torra", Fg: "#e6d9db", Muted: "#72696a", Accent: "#f38d70", Accent2: "#f9cc6c", Accent3: "#a8a9eb",
+			BorderColor: "#7d4d3b", Done: "#adda78", Danger: "#fd6883", Selection: "#403e41", Border: "rounded",
 		},
 		{
 			// Claro: o herói ao amanhecer. Verde, âmbar e azul sobre fundo claro.
